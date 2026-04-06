@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Prompt Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI Prompt Library</h1>
+      <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Search prompts...">
+      </div>
+    </header>
+
+    <main id="promptList">
+      <!-- Prompts will be injected here -->
+    </main>
+
+    <div id="emptyState" class="empty-state">
+      <p>No prompts found. Add your first one!</p>
+    </div>
+
+    <footer>
+      <button id="addBtn" class="primary-btn">Add New Prompt</button>
+    </footer>
+
+    <!-- Add/Edit Modal -->
+    <div id="modal" class="modal hidden">
+      <div class="modal-content">
+        <h2 id="modalTitle">Add Prompt</h2>
+        <input type="text" id="promptTitle" placeholder="Title (e.g., Code Refactor)">
+        <input type="text" id="promptTags" placeholder="Tags (comma separated)">
+        <textarea id="promptContent" placeholder="Paste your prompt here..."></textarea>
+        <div class="modal-actions">
+          <button id="cancelBtn" class="secondary-btn">Cancel</button>
+          <button id="saveBtn" class="primary-btn">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
